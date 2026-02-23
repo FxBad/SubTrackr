@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SubTrackr – Lacak, kelola, dan hentikan kebocoran biaya langganan Anda. Detektif keuangan pribadi Anda yang tidak pernah tidur." />
+  <title>SubTrackr – Hentikan Kebocoran Uangmu</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <i data-lucide="layers" class="logo-icon"></i>
+        Sub<span class="logo-accent">Trackr</span>
+      </a>
+      <a href="#waitlist" class="btn btn-outline btn-sm">Dapatkan Akses</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════════
+         HERO SECTION — The Reality Check
+    ═══════════════════════════════════════════════ -->
+    <section id="hero">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-glow"></div>
+
+      <div class="container hero-container">
+        <!-- Text Content -->
+        <div class="hero-content reveal">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            <span id="live-counter">1.247</span> orang sudah bergabung
+          </div>
+
+          <h1 class="hero-title">
+            Berhenti Membayar Aplikasi yang
+            <span class="highlight">Tidak Lagi Anda Gunakan.</span>
+          </h1>
+
+          <p class="hero-sub">
+            SubTrackr melacak, mengelola, dan mengingatkanmu sebelum tagihan siluman
+            memotong saldo rekeningmu. Tahu persis ke mana uangmu bocor.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#waitlist" class="btn btn-primary btn-lg pulse-glow">
+              Amankan Early Access – Gratis
+            </a>
+            <a href="#features" class="btn btn-ghost btn-lg">
+              Lihat Cara Kerja <i data-lucide="chevron-down" class="btn-icon"></i>
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <span class="trust-item"><span class="trust-dot green"></span>Tanpa kartu kredit</span>
+            <span class="trust-item"><span class="trust-dot green"></span>Akses gratis selamanya untuk early bird</span>
+          </div>
+        </div>
+
+        <!-- Phone Mockup -->
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="phone-glow-bg"></div>
+          <div class="phone-mockup">
+            <div class="phone-frame">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="phone-statusbar">
+                  <span>9:41</span>
+                  <span class="statusbar-icons">
+                    <i data-lucide="signal" class="status-icon"></i>
+                    <i data-lucide="wifi" class="status-icon"></i>
+                    <i data-lucide="battery-full" class="status-icon"></i>
+                  </span>
+                </div>
+                <div class="phone-header-label">SubTrackr – Tagihan Bulan Ini</div>
+
+                <!-- Notification Cards -->
+                <div class="notif-card notif-danger anim-slide-in" style="--delay: 0.2s">
+                  <div class="notif-logo notif-netflix">
+                    <img src="https://cdn.simpleicons.org/netflix/ffffff" class="notif-brand-icon" alt="Netflix" />
+                  </div>
+                  <div class="notif-body">
+                    <div class="notif-row">
+                      <span class="notif-app">Netflix</span>
+                      <span class="notif-amount danger-text shakeable">–Rp186.000</span>
+                    </div>
+                    <div class="notif-desc">Tagihan bulanan berhasil ditarik</div>
+                    <div class="notif-time">2 menit lalu</div>
+                  </div>
+                </div>
+
+                <div class="notif-card notif-warn anim-slide-in" style="--delay: 0.5s">
+                  <div class="notif-logo notif-gym"><i data-lucide="dumbbell" class="notif-icon"></i></div>
+                  <div class="notif-body">
+                    <div class="notif-row">
+                      <span class="notif-app">Gym Premium</span>
+                      <span class="notif-amount danger-text shakeable">–Rp500.000</span>
+                    </div>
+                    <div class="notif-desc">Kamu belum pergi gym 3 bulan</div>
+                    <div class="notif-time">1 jam lalu</div>
+                  </div>
+                </div>
+
+                <div class="notif-card notif-warn anim-slide-in" style="--delay: 0.8s">
+                  <div class="notif-logo notif-spotify">
+                    <img src="https://cdn.simpleicons.org/spotify/ffffff" class="notif-brand-icon" alt="Spotify" />
+                  </div>
+                  <div class="notif-body">
+                    <div class="notif-row">
+                      <span class="notif-app">Spotify Premium</span>
+                      <span class="notif-amount danger-text shakeable">–Rp54.990</span>
+                    </div>
+                    <div class="notif-desc">Auto-renew aktif</div>
+                    <div class="notif-time">Kemarin</div>
+                  </div>
+                </div>
+
+                <div class="notif-card notif-ghost anim-slide-in" style="--delay: 1.1s">
+                  <div class="notif-logo notif-figma">
+                    <img src="https://cdn.simpleicons.org/figma/ffffff" class="notif-brand-icon" alt="Figma" />
+                  </div>
+                  <div class="notif-body">
+                    <div class="notif-row">
+                      <span class="notif-app">Figma Pro</span>
+                      <span class="notif-amount danger-text shakeable">–Rp229.000</span>
+                    </div>
+                    <div class="notif-desc">Trial berakhir dalam 24 jam!</div>
+                    <div class="notif-time">Hari ini</div>
+                  </div>
+                </div>
+
+                <div class="phone-total">
+                  <span class="phone-total-label">Total kebocoran bulan ini</span>
+                  <span class="phone-total-amount shakeable">–Rp969.990</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator">
+        <span>scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+         PROBLEM SECTION — The Pain Point
+    ═══════════════════════════════════════════════ -->
+    <section id="problem">
+      <div class="container">
+        <div class="section-tag reveal"><i data-lucide="triangle-alert" class="tag-icon"></i> Masalah Nyata</div>
+        <h2 class="section-title reveal">
+          Kematian karena<br />
+          <span class="highlight">Seribu Tagihan Kecil.</span>
+        </h2>
+        <p class="section-desc reveal">
+          Hanya <span class="text-danger shakeable">Rp49.000</span> di sini,
+          <span class="text-danger shakeable">Rp150.000</span> di sana.
+          Tanpa sadar, Anda menghabiskan jutaan rupiah per tahun untuk layanan yang
+          bahkan lupa pernah Anda daftar. Kami menyebutnya:
+        </p>
+
+        <div class="trap-label reveal">
+          <span>The Subscription Trap™</span>
+        </div>
+
+        <!-- Stats Row -->
+        <div class="stats-row reveal">
+          <div class="stat-card">
+            <div class="stat-number" data-count="4200000">0</div>
+            <div class="stat-label">Rata-rata pemborosan langganan / tahun</div>
+            <div class="stat-context">Per orang Indonesia urban</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-count="7">0</div>
+            <div class="stat-label">Jumlah rata-rata langganan aktif</div>
+            <div class="stat-context">Tapi hanya 4 yang rutin dipakai</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-count="62">0</div>
+            <div class="stat-label">% orang tidak tahu biaya total langganannya</div>
+            <div class="stat-context">Sumber: Consumer Finance Survey 2024</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+         CALCULATOR SECTION — Interactive Pain
+    ═══════════════════════════════════════════════ -->
+    <section id="calculator">
+      <div class="container">
+        <div class="calc-card reveal">
+          <div class="calc-header">
+            <div class="section-tag"><i data-lucide="calculator" class="tag-icon"></i> Kalkulator Kebocoran</div>
+            <h2 class="calc-title">Berapa Banyak Uang yang Bocor dari Rekeningmu?</h2>
+            <p class="calc-sub">Geser slider untuk melihat estimasi biaya langgananmu per tahun.</p>
+          </div>
+
+          <div class="calc-body">
+            <div class="slider-section">
+              <div class="slider-label-row">
+                <span>Jumlah langganan aktif:</span>
+                <span class="slider-value-display" id="slider-count">5 langganan</span>
+              </div>
+              <input
+                type="range"
+                id="sub-slider"
+                class="custom-slider"
+                min="1" max="15" value="5"
+                aria-label="Jumlah langganan"
+              />
+              <div class="slider-ticks">
+                <span>1</span><span>5</span><span>10</span><span>15</span>
+              </div>
+            </div>
+
+            <div class="calc-results">
+              <div class="calc-result-card monthly">
+                <div class="result-label">Biaya Bulanan</div>
+                <div class="result-amount" id="monthly-cost">Rp750.000</div>
+                <div class="result-note">Estimasi berdasarkan rata-rata langganan</div>
+              </div>
+              <div class="calc-divider"><i data-lucide="arrow-right" class="calc-arrow-icon"></i></div>
+              <div class="calc-result-card annual danger-card">
+                <div class="result-label">Yang Bocor Per Tahun</div>
+                <div class="result-amount result-danger shakeable" id="annual-cost">Rp9.000.000</div>
+                <div class="result-note">Bisa beli tiket Bali PP 3x 😬</div>
+              </div>
+            </div>
+
+            <div class="calc-savings-bar">
+              <div class="savings-bar-label">Potensi hemat dengan SubTrackr:</div>
+              <div class="savings-bar-track">
+                <div class="savings-bar-fill" id="savings-bar" style="width: 30%"></div>
+              </div>
+              <div class="savings-bar-amount">
+                Hemat hingga <strong id="potential-savings">Rp2.700.000</strong>/tahun
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+         FEATURES SECTION — The Solution
+    ═══════════════════════════════════════════════ -->
+    <section id="features">
+      <div class="container">
+        <div class="section-tag reveal"><i data-lucide="sparkles" class="tag-icon"></i> Solusi</div>
+        <h2 class="section-title reveal">
+          Tiga Fitur yang Akan Mengubah<br />
+          <span class="highlight">Cara Kamu Mengelola Uang.</span>
+        </h2>
+
+        <div class="features-grid">
+
+          <!-- Feature 1 -->
+          <div class="feature-card reveal reveal-delay-0">
+            <div class="feature-icon-wrap">
+              <div class="feature-icon"><i data-lucide="scan-search"></i></div>
+            </div>
+            <div class="feature-num">01</div>
+            <h3 class="feature-title">Autodetect Subscriptions</h3>
+            <p class="feature-desc">
+              Hubungkan email atau mutasi bank, biarkan AI kami menemukan semua
+              "penumpang gelap" di rekening Anda. Tidak ada yang bisa bersembunyi.
+            </p>
+            <div class="feature-tag">AI-Powered</div>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-card feature-card-highlight reveal reveal-delay-1">
+            <div class="feature-icon-wrap">
+              <div class="feature-icon"><i data-lucide="bell-ring"></i></div>
+            </div>
+            <div class="feature-num">02</div>
+            <h3 class="feature-title">24h Early Warning</h3>
+            <p class="feature-desc">
+              Dapatkan notifikasi 24 jam sebelum masa free trial habis atau
+              tagihan bulanan ditarik. Tidak ada lagi kejutan di rekening.
+            </p>
+            <div class="feature-tag feature-tag-green">Most Popular</div>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon-wrap">
+              <div class="feature-icon"><i data-lucide="zap"></i></div>
+            </div>
+            <div class="feature-num">03</div>
+            <h3 class="feature-title">One-Click Cancel</h3>
+            <p class="feature-desc">
+              Panduan langkah-demi-langkah untuk berhenti berlangganan langsung
+              dari aplikasi. Tidak perlu buka 5 tab berbeda hanya untuk cancel.
+            </p>
+            <div class="feature-tag">Coming Soon</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+         CHART SECTION — Data Visualization
+    ═══════════════════════════════════════════════ -->
+    <section id="chart-section">
+      <div class="container">
+        <div class="chart-wrapper reveal">
+          <div class="chart-content">
+            <div class="section-tag"><i data-lucide="pie-chart" class="tag-icon"></i> Rata-rata Pengeluaran Langganan</div>
+            <h2 class="chart-title">Ke mana sebenarnya uangmu pergi?</h2>
+            <p class="chart-sub">
+              Data dari 1.000+ beta tester SubTrackr. Angka ini lebih menyakitkan
+              dari yang kamu bayangkan.
+            </p>
+
+            <div class="chart-legend">
+              <div class="legend-item">
+                <span class="legend-dot" style="background: #39FF14"></span>
+                <span class="legend-label">Hiburan</span>
+                <span class="legend-value">40%</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot" style="background: #00B4FF"></span>
+                <span class="legend-label">Produktivitas / Kerja</span>
+                <span class="legend-value">30%</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot" style="background: #FF4444"></span>
+                <span class="legend-label">Sia-sia (lupa pakai)</span>
+                <span class="legend-value">30%</span>
+              </div>
+            </div>
+
+            <p class="chart-insight">
+              <i data-lucide="triangle-alert" class="inline-icon text-danger"></i>
+              <strong>30% dari pengeluaranmu adalah "zombie subscriptions"</strong> –
+              layanan yang tidak kamu sadari masih aktif.
+            </p>
+          </div>
+
+          <div class="chart-visual">
+            <div class="donut-container">
+              <svg viewBox="0 0 200 200" class="donut-svg" id="donut-chart">
+                <!-- Background circle -->
+                <circle cx="100" cy="100" r="70" fill="none" stroke="#1A1A1A" stroke-width="28" />
+
+                <!-- Segment: Hiburan 40% - Green -->
+                <circle
+                  cx="100" cy="100" r="70"
+                  fill="none"
+                  stroke="#39FF14"
+                  stroke-width="28"
+                  stroke-dasharray="175.93 263.89"
+                  stroke-dashoffset="0"
+                  stroke-linecap="butt"
+                  class="donut-segment"
+                  transform="rotate(-90 100 100)"
+                />
+                <!-- Segment: Kerja 30% - Blue -->
+                <circle
+                  cx="100" cy="100" r="70"
+                  fill="none"
+                  stroke="#00B4FF"
+                  stroke-width="28"
+                  stroke-dasharray="131.95 307.87"
+                  stroke-dashoffset="-175.93"
+                  stroke-linecap="butt"
+                  class="donut-segment"
+                  transform="rotate(-90 100 100)"
+                />
+                <!-- Segment: Sia-sia 30% - Red -->
+                <circle
+                  cx="100" cy="100" r="70"
+                  fill="none"
+                  stroke="#FF4444"
+                  stroke-width="28"
+                  stroke-dasharray="131.95 307.87"
+                  stroke-dashoffset="-307.88"
+                  stroke-linecap="butt"
+                  class="donut-segment"
+                  transform="rotate(-90 100 100)"
+                />
+              </svg>
+              <div class="donut-center">
+                <div class="donut-center-label">Bocor</div>
+                <div class="donut-center-pct">30%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+         SOCIAL PROOF — The Curiosity
+    ═══════════════════════════════════════════════ -->
+    <section id="social-proof">
+      <div class="container">
+        <div class="proof-header reveal">
+          <div class="section-tag"><i data-lucide="star" class="tag-icon"></i> Social Proof</div>
+          <h2 class="section-title">
+            1.000+ Beta Tester Sudah<br />
+            <span class="highlight">Menutup Keran Kebocoran.</span>
+          </h2>
+          <p class="section-desc">
+            Rata-rata penghematan: <span class="text-green shakeable"><strong>Rp2.400.000/tahun</strong></span>.
+            Bukan angka marketing. Ini data nyata dari uji coba beta kami.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal reveal-delay-0">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">
+              Baru sadar masih bayar aplikasi edit foto dari 2021. SubTrackr
+              menyelamatkan saldo saya! Langsung cancel 4 langganan yang lupa saya nonaktifkan.
+            </p>
+            <div class="testimonial-footer">
+              <div class="testimonial-avatar">B</div>
+              <div>
+                <div class="testimonial-name">Budi Santoso</div>
+                <div class="testimonial-role">Freelancer, Jakarta</div>
+              </div>
+              <div class="testimonial-saved">
+                <span class="saved-label">Hemat</span>
+                <span class="saved-amount">Rp1.8 juta</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal reveal-delay-1">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">
+              Saya kira cuma bayar 3 langganan, ternyata ada 9. Termasuk trial Netflix
+              yang lupa di-cancel 8 bulan lalu. Bayar Rp1.4 juta untuk konten yang
+              tidak pernah saya tonton. Gila.
+            </p>
+            <div class="testimonial-footer">
+              <div class="testimonial-avatar">A</div>
+              <div>
+                <div class="testimonial-name">Ayu Rahmawati</div>
+                <div class="testimonial-role">Marketing Exec, Bandung</div>
+              </div>
+              <div class="testimonial-saved">
+                <span class="saved-label">Hemat</span>
+                <span class="saved-amount">Rp3.2 juta</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal reveal-delay-2">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">
+              Fitur early warning-nya beneran game changer. Notif 24 jam sebelum
+              tagihan masuk bikin saya bisa cancel yang tidak mau dilanjutkan.
+              Tidak ada lagi penyesalan di akhir bulan.
+            </p>
+            <div class="testimonial-footer">
+              <div class="testimonial-avatar">R</div>
+              <div>
+                <div class="testimonial-name">Rizky Pratama</div>
+                <div class="testimonial-role">Mahasiswa S2, Surabaya</div>
+              </div>
+              <div class="testimonial-saved">
+                <span class="saved-label">Hemat</span>
+                <span class="saved-amount">Rp2.1 juta</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lead Magnet Banner -->
+        <div class="lead-magnet reveal">
+          <div class="lead-magnet-icon"><i data-lucide="file-text"></i></div>
+          <div class="lead-magnet-text">
+            <strong>Gratis untuk Anggota Early Access:</strong>
+            <span> "Daftar 50 Layanan yang Paling Sering Menagih Diam-diam dan Cara Mematikannya" (PDF)</span>
+          </div>
+          <a href="#waitlist" class="btn btn-outline btn-sm">Ambil Gratis <i data-lucide="arrow-right" class="btn-icon"></i></a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+         FINAL CTA — The FOMO
+    ═══════════════════════════════════════════════ -->
+    <section id="waitlist">
+      <div class="container">
+        <div class="waitlist-card reveal">
+          <div class="waitlist-bg-glow"></div>
+
+          <div class="section-tag"><i data-lucide="rocket" class="tag-icon"></i> Early Access</div>
+          <h2 class="waitlist-title">
+            Siap Menutup Keran<br />
+            <span class="highlight">Kebocoran Uang Anda?</span>
+          </h2>
+          <p class="waitlist-sub">
+            Bergabunglah dengan daftar tunggu eksklusif. Jadilah yang pertama mendapatkan
+            fitur <strong>Auto-Cancel</strong> dan PDF gratis senilai Rp149.000.
+          </p>
+
+          <!-- Live counter -->
+          <div class="waitlist-urgency">
+            <span class="urgency-dot"></span>
+            <span><strong id="waitlist-counter-display">1.247</strong> orang sudah bergabung hari ini</span>
+          </div>
+
+          <!-- Email Form -->
+          <form class="waitlist-form" id="waitlist-form" novalidate>
+            <div class="form-group">
+              <input
+                type="email"
+                id="email-input"
+                class="form-input"
+                placeholder="emailkamu@gmail.com"
+                required
+                autocomplete="email"
+              />
+              <button type="submit" class="btn btn-primary btn-form pulse-glow">
+                Dapatkan Akses Prioritas <i data-lucide="arrow-right" class="btn-icon"></i>
+              </button>
+            </div>
+            <div class="form-error" id="form-error" aria-live="polite"></div>
+          </form>
+
+          <!-- Success State (hidden initially) -->
+          <div class="waitlist-success" id="waitlist-success" hidden>
+            <div class="success-icon"><i data-lucide="check"></i></div>
+            <h3 class="success-title">Kamu Masuk! 🎉</h3>
+            <p class="success-pos">Posisi kamu di daftar tunggu:</p>
+            <div class="success-rank" id="success-rank">#<span>500</span></div>
+            <p class="success-referral">
+              Ajak <strong>3 teman</strong> untuk naik ke <strong>urutan 10 besar</strong>
+              dan mendapatkan akses beta eksklusif lebih awal!
+            </p>
+            <div class="share-buttons">
+              <button class="btn btn-share" onclick="shareWhatsApp()">
+                <span>WhatsApp</span>
+              </button>
+              <button class="btn btn-share" onclick="copyReferral()">
+                <span id="copy-btn-text">Salin Link Referral</span>
+              </button>
+            </div>
+            <div class="lead-magnet-inline">
+              <i data-lucide="file-text" class="inline-icon"></i>
+              <a href="#" class="lead-link">Unduh PDF Gratis "50 Layanan Silent Billing" <i data-lucide="arrow-right" class="btn-icon"></i></a>
+            </div>
+          </div>
+
+          <!-- Trust signals -->
+          <div class="waitlist-trust">
+            <span><i data-lucide="lock" class="trust-icon-svg"></i> Data aman & tidak akan dijual</span>
+            <span class="trust-sep">·</span>
+            <span><i data-lucide="mail" class="trust-icon-svg"></i> Bisa unsubscribe kapan saja</span>
+            <span class="trust-sep">·</span>
+            <span><i data-lucide="gift" class="trust-icon-svg"></i> PDF gratis langsung di inbox</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <a href="#" class="nav-logo">
+        <i data-lucide="layers" class="logo-icon"></i>
+        Sub<span class="logo-accent">Trackr</span>
+      </a>
+      <p class="footer-tagline">Detektif Keuangan Pribadi yang Tidak Pernah Tidur.</p>
+      <p class="footer-copy">© 2026 SubTrackr. Dibuat dengan kesal melihat tagihan siluman.</p>
+    </div>
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
